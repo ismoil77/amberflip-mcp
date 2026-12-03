@@ -8,6 +8,12 @@ app, `amberflip-cli` and the MCP server, which always ship together. Dates are y
 - First public version of this repository: install guide, MCP Registry entry, Claude Code plugin
   and marketplace, and nine skills. No change to the program.
 
+## 1.0.3 (2026-12-03)
+
+- HEIC and HEIF photos are read: JPG, PNG, WEBP, PDF and the picture tools. On Linux this needs
+  FFmpeg 8.1 or newer.
+- AVIF pictures convert to PDF.
+
 ## 1.0.1 (2026-11-16)
 
 - Windows: an automatic update of Amberflip no longer cuts off an AI app's waiting MCP server. The

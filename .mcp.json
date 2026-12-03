@@ -2,7 +2,7 @@
   "mcpServers": {
     "amberflip": {
       "command": "npx",
-      "args": ["-y", "amberflip-cli@1.0.1", "mcp"]
+      "args": ["-y", "amberflip-cli@1.0.3", "mcp"]
     }
   }
 }

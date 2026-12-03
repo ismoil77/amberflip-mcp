@@ -8,12 +8,12 @@
     "source": "github"
   },
   "websiteUrl": "https://amberflip.com",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "amberflip-cli",
-      "version": "1.0.1",
+      "version": "1.0.3",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
