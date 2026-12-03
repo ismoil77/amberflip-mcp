@@ -38,7 +38,8 @@ You need one of:
 
 Supported systems: Windows x64, Linux x64, and macOS 13 or later (Apple silicon and Intel). For
 video and sound Amberflip uses FFmpeg: the Windows and macOS packages include it, on Linux install
-it with your package manager (`apt install ffmpeg` and the like). Ghostscript (PDF) and
+it with your package manager (`apt install ffmpeg` and the like). HEIC photos need version 1.0.3 or newer, and on Linux
+also FFmpeg 8.1 or newer (Debian and Ubuntu often have an older one). Ghostscript (PDF) and
 LibreOffice (office documents) are optional extras; an operation whose program is missing does not
 appear in `list_operations`.
 
